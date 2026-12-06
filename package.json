@@ -1,0 +1,12 @@
+{
+  "name": "photobox-studio",
+  "version": "1.0.0",
+  "description": "Photobox Studio Online — 100% lokal di browser dengan TypeScript & 8 template estetik.",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.0"
+  }
+}
